@@ -22,7 +22,8 @@ every 2 minutes the board will report that it is OK to the topic RCP/state/HOSTN
 
 when the board powers up it will send a message to RCP/state/HOST/PCMCU with Online and when the board goes offline it will send a message offline to that same topic. these messages are retained so you will always know if it is online or off
 
-also when it powers up it will send a message as to whether it was reconnected or rebooted to the topic RCP/state/HOSTNAME/PCMCU/boot
+Also when it powers up it will send a message as to whether it was reconnected or rebooted to the topic RCP/state/HOSTNAME/PCMCU/boot
+It will also send the IP address and the firmware version in the topics RCP/state/HOST/PCMU/IP and RCP/state/HOST/PCMU/Firmware
 
 ### HTTP ###
 If you go to the ip address of the board you will get information on the board (you will have to sign in with the username and password for the firmware update
